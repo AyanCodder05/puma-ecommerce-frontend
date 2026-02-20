@@ -1,0 +1,2373 @@
+/* General Layout */
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background-color: #f9edb1; /* Light background */
+  align-items: center;
+  /* padding: 1000px,150px; */
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background-color: rgb(248, 242, 180);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header a {
+  text-decoration: none;
+  color: #333;
+}
+
+.logo a {
+  font-weight: bold;
+  font-size: 1.2em;
+}
+
+.nav-links a {
+  margin-left: 20px;
+}
+
+.main-content {
+  padding: 20px;
+}
+
+/* Home Page (Page 1) */
+.home-page {
+  position: relative;
+    height: 80vh; /* Adjust height as needed */
+    background-color: var(--grey-bg);
+    /*  */
+    background-image: url('https://t3.ftcdn.net/jpg/16/40/81/40/240_F_1640814007_bqfoDUROWshKpqBXHugJwOFyLJEJkw9U.jpg'); /* Placeholder path for the NEW COLLECTION image */
+    background-size: cover;
+    background-position: center;
+    color: var(--text-light); /* Assuming the background image is dark */
+    display: flex;
+    align-items: center;
+     padding-left: 450px; 
+}
+
+.hero-banner {
+  /* background-color: rgba(250, 244, 244, 0.4); Semi-transparent overlay */
+    padding: 20px;
+   margin-top: 20px; 
+}
+.hero-banner h1 {
+    font-size: 3rem;
+    line-height: 1.1;
+     margin-bottom: 10px;
+}
+
+.hero-banner p {
+    font-size: 1.2rem;
+    /* margin-bottom: 25px; */
+}
+
+.shop-now-button {
+    background-color: var(--puma-red);
+    color: var(--text-light);
+    padding: 160px 500px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+
+
+
+
+
+/* SHOP */
+
+
+
+/* --- Header/Banner Area --- */
+
+/* --- Global Resets and Body Styling --- */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #F8F4F2; /* Light beige background for the body */
+}
+
+/* --- Navigation/Header Styling (Basic structure - assume a separate component for full fidelity) --- */
+.header-container { /* Assuming a wrapper for your header content */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background-color: white;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+.header-container a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    margin-left: 20px;
+}
+.logo-text {
+    font-size: 1.5em;
+    font-weight: 700;
+    color: #333;
+}
+
+/* --- 2. Main Page Layout and Background Shape --- */
+
+.shop-page {
+    padding: 20px 50px 50px 50px; /* Adjust padding for visual spacing */
+    position: relative;
+}
+
+/* Background shape (The large beige/tan blotch) */
+.shop-page::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 350px; 
+    background-color: #E8D9C8; /* The prominent beige color */
+    /* Creates the rounded, irregular shape at the bottom */
+    border-bottom-left-radius: 40% 10%;
+    border-bottom-right-radius: 40% 10%;
+    z-index: 0;
+}
+
+/* Header Text (Find Your Perfect Pair) */
+.shop-page h2 {
+    font-size: 2.5em;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 5px;
+    position: relative; 
+    z-index: 1;
+}
+
+.shop-page > p {
+    font-size: 1.1em;
+    color: #666;
+    margin-bottom: 30px;
+    position: relative;
+    z-index: 1;
+}
+
+/* Main Content Wrapper (The large white card containing the filters and products) */
+.shop-layout {
+    display: flex;
+    gap: 30px;
+    background-color: rgb(248, 249, 247);
+    padding: 300px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    position: relative;
+    z-index: 2; /* Ensures it sits above the beige background */
+}/* --- Sidebar (Left-hand Filter Panel) --- */
+.sidebar {
+    flex: 0 0 250px; /* Fixed width for the sidebar */
+    padding-right: 30px;
+    border-right: 1px solid #eee; /* Divider line */
+}
+
+.sidebar h3 {
+    font-size: 1em;
+    color: #333;
+    margin-top: 20px;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+/* Checkbox Lists (Products & Category) */
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar li {
+    font-size: 0.9em;
+    color: #555;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+/* Checkbox Simulation (The square box next to 'Sneakers') */
+.sidebar li::before {
+    content: '';
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    margin-right: 10px;
+    background-color: white;
+}
+
+/* Highlight for 'Sneakers' (Selected Checkbox) */
+.sidebar li:first-child::before { 
+    background-color: #5E5E5E; 
+    border-color: #5E5E5E;
+}
+
+/* Price Range display (needs to be adapted if not using a range input) */
+.sidebar p { /* Targeting 'Rs700 - Rs10k' placeholder */
+    font-size: 0.9em;
+    color: #555;
+    margin-top: -5px;
+    margin-bottom: 25px;
+}
+
+/* Colour Swatches (Requires a wrapper div with class .color-options) */
+.color-options {
+    display: flex;
+    gap: 10px;
+    margin-top: 5px;
+}
+.color-swatch { /* You need to add this class to your React component for colors */
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    cursor: pointer;
+    box-shadow: 0 0 0 1px #ccc;
+}
+/* Styling the selected swatch (the second one in the image) */
+.color-options .color-swatch:nth-child(2) { 
+    border: 2px solid #E8D9C8; /* Outer light ring */
+    box-shadow: 0 0 0 4px #900C3F; /* Inner dark ring */
+}
+
+/* Size Options */
+.size-options {
+    display: flex;
+    gap: 8px;
+    margin-top: 10px;
+}
+.size-options span { /* You need to wrap each number in a <span> tag in React */
+    width: 30px;
+    height: 30px;
+    line-height: 30px;
+    text-align: center;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.9em;
+    color: #555;
+    font-weight: 500;
+}
+/* Highlight for Size '6' (Selected) */
+.size-options span:first-child {
+    background-color: #333;
+    color: white;
+    border-color: #333;
+}/* --- Product Grid (Right-hand Content Area) --- */
+.product-grid {
+    flex: 1; 
+    /* The core grid layout for product cards (two columns shown in the image) */
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 30px 20px; 
+}
+
+/* Sort Options Bar */
+.sort-options {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 25px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+    /* Spans the full width of the grid container (2 columns) */
+    grid-column: 1 / -1; 
+}
+
+.sort-options span {
+    font-weight: 500;
+    color: #555;
+    margin-right: 5px;
+}
+
+.sort-options button {
+    background: none;
+    border: none;
+    padding: 5px 0;
+    cursor: pointer;
+    font-size: 1em;
+    color: #555;
+    font-weight: 500;
+}
+
+/* Highlight for 'Popularity' (Selected sort option) */
+.sort-options button:first-of-type { 
+    color: #000;
+    font-weight: 700;
+    border-bottom: 2px solid #333; 
+}
+
+/* --- Individual Product Card --- */
+
+.product-card {
+    background-color: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    padding: 15px;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.product-image {
+    width: 100%;
+    height: 180px; 
+    overflow: hidden;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.product-image img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain; 
+}
+
+.product-name {
+    font-size: 1em;
+    font-weight: 600;
+    color: #333;
+    margin: 5px 0;
+}
+
+.product-price {
+    font-size: 1.1em;
+    color: #333;
+    font-weight: 700;
+    margin: 5px 0 10px 0;
+}
+
+/* Star Rating Simulation (Requires stars to be added to ProductCard) */
+.product-card .stars { 
+    color: gold;
+    font-size: 0.9em;
+    margin-bottom: 10px;
+}
+
+/* Add to Cart Button */
+.add-to-cart-button {
+    background-color: #A064FF; /* Soft purple color */
+    color: white;
+    border: none;
+    padding: 10px 0; /* Full width button */
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+    width: 100%; 
+    margin-top: 10px;
+    transition: background-color 0.2s;
+}
+
+.add-to-cart-button:hover {
+    background-color: #7957bd;
+}
+
+/* "New" Badge */
+.product-card::before {
+    content: 'New';
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: #333; 
+    color: white;
+    font-size: 0.7em;
+    font-weight: bold;
+    padding: 4px 10px;
+    border-top-left-radius: 8px;
+    z-index: 10;
+}
+
+/* Remove 'New' badge from the third and fourth card */
+.product-grid > .product-card:nth-child(3)::before,
+.product-grid > .product-card:nth-child(4)::before {
+    content: none;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* PRODUCT */
+/*
+ * General Variables (Reusing the theme from the previous Shop page)
+ */
+:root {
+    --primary-color: #555; /* For text and links */
+    --accent-color: #f7a94b; /* Orange/Brownish color for highlights and price */
+    --background-color-page: #f7f1e7; /* Light beige background for the entire page */
+    --container-background: #ffffff; /* White background for the main content box */
+    --detail-panel-background: #fdf5e6; /* Lighter beige/off-white for the right detail panel */
+    --dark-gray: #333;
+    --light-gray: #eee;
+    --button-primary: #a366d9; /* Purple for Buy Now/Add to Cart */
+    --star-color: gold;
+    --heart-color: #e54d6a;
+    /* margin: 0 auto;
+    padding: 30px 20px; */
+     /* Red for the heart icon */
+}
+
+/* Base Styles */
+.product-detail-page {
+  /* margin: 0 auto; */
+    padding:  400px;
+    background-color: var(--background-color-page);
+  
+    font-family: Arial, sans-serif;
+    min-height: 30vh;
+    padding: 450px;
+    position: relative;
+    height: 80vh; /* Adjust height as needed */
+    background-color: var(--grey-bg);
+
+     /* Ensure it takes up enough vertical space */
+}
+
+/* Main PDP Container */
+.pdp-container {
+    display: flex;
+    margin: 0 auto;
+    padding: 30px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    box-shadow: 0 10px 20px rgba(223, 13, 13, 0.1);
+    border-radius: 8px;
+    overflow: hidden; /* Contains the background element */
+    position: relative;
+    z-index: 1; /* For stacking context with the background swoosh */
+}
+
+/* Background Swoosh/Shape (Simulated) */
+.product-detail-page::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 100%;
+    background-color: var(--background-color-page);
+    /* This shape mimics the curved beige area in the image */
+    background-image: radial-gradient(circle at 120% 10%, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0) 50%, var(--detail-panel-background) 50%);
+    z-index: 0;
+}
+
+/* Adjusting the container to sit above the background */
+.pdp-container {
+    position: relative;
+    z-index: 10;
+}
+
+
+/*
+ * Left Panel (Image, Price, Buttons)
+ */
+.pdp-left-panel {
+    flex: 1;
+    background-color: var(--container-background);
+    padding: 30px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.product-image-large {
+    background-color: var(--light-gray);
+    width: 100%;
+    height: 400px; /* Large area for the product image */
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--dark-gray);
+    font-size: 1.1em;
+    border-radius: 5px;
+    /* To show the brown bag image effect */
+    background-image: url('https://rukminim2.flixcart.com/image/480/640/xif0q/hand-messenger-bag/9/l/o/hand-bag178-11-2-exthb-178-handbag-exotic-8-5-original-imahc7m8ehchjh5m.jpeg?q=90'); /* Placeholder for the actual image */
+    background-size: cover;
+    background-position: center;
+}
+
+.pdp-new-tag {
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: var(--dark-gray);
+    color: white;
+    padding: 8px 20px;
+    font-size: 1em;
+    font-weight: bold;
+    text-transform: uppercase;
+    z-index: 10;
+}
+
+.pdp-wishlist-icon {
+    position: absolute;
+    top: 35px;
+    right: 35px;
+    font-size: 1.8em;
+    color: var(--heart-color);
+    cursor: pointer;
+    z-index: 10;
+}
+
+.pdp-price {
+    font-size: 2em;
+    font-weight: bold;
+    color: var(--dark-gray);
+    margin-bottom: 30px;
+}
+
+.pdp-actions {
+    display: flex;
+    width: 100%;
+    gap: 15px;
+}
+
+.pdp-buy-now-button,
+.pdp-add-to-cart-button {
+    flex: 1;
+    padding: 15px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: bold;
+    transition: background-color 0.2s;
+    text-transform: uppercase;
+}
+
+.pdp-buy-now-button {
+    background-color: var(--button-primary);
+    color: white;
+}
+
+.pdp-buy-now-button:hover {
+    background-color: #8c53c4;
+}
+
+.pdp-add-to-cart-button {
+    background-color: var(--button-primary);
+    color: white;
+}
+
+.pdp-add-to-cart-button:hover {
+    background-color: #8c53c4;
+}
+
+
+/*
+ * Right Panel (Details, Rating, Color Picker)
+ */
+.pdp-right-panel {
+    flex: 1;
+    background-color: var(--detail-panel-background);
+    padding: 30px;
+}
+
+.pdp-brand-name {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: var(--dark-gray);
+    margin: 0 0 5px 0;
+}
+
+.pdp-product-name {
+    font-size: 2.5em;
+    font-weight: 300; /* Lighter weight for the main title */
+    color: var(--dark-gray);
+    margin: 0 0 20px 0;
+}
+
+/* Rating Section */
+.pdp-rating-section {
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid var(--light-gray);
+}
+
+.pdp-rating-number {
+    font-size: 1.8em;
+    font-weight: bold;
+    color: var(--dark-gray);
+    margin-right: 15px;
+}
+
+.pdp-stars {
+    font-size: 1.2em;
+    color: var(--star-color);
+    margin-right: 10px;
+}
+
+.pdp-stars .star {
+    margin-right: 2px;
+}
+
+.pdp-reviews-count {
+    font-size: 0.9em;
+    color: var(--primary-color);
+    margin: 0;
+}
+
+/* Color Selection Section */
+.pdp-color-selection {
+    margin-bottom: 30px;
+}
+
+.pdp-section-title {
+    font-size: 1.1em;
+    font-weight: bold;
+    color: var(--dark-gray);
+    margin-bottom: 15px;
+}
+
+.color-options-container {
+    display: flex;
+    gap: 15px;
+}
+
+.color-option {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    cursor: pointer;
+    border: 3px solid transparent; /* Base border for spacing */
+    transition: border-color 0.2s;
+}
+
+/* Specific colors for the dummy data */
+.color-option[style*="white"] { border: 1px solid #ccc; }
+.color-option[style*="maroon"] { background-color: #800000; }
+.color-option[style*="skyblue"] { background-color: #87ceeb; }
+.color-option[style*="purple"] { background-color: #800080; }
+
+
+.color-option.selected {
+    border-color: var(--dark-gray); /* Highlight selected color */
+    transform: scale(1.1);
+}
+
+
+
+
+
+
+
+
+
+
+.new-collection-text {
+  font-size: 1cm;
+  color: #f4ecec;
+}
+
+.shop-now-button {
+  background-color: var(--puma-red);
+    color: var(--text-light);
+    padding: 15px 30px; 
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 5px;
+}
+.product-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    /* This background color ensures the image placeholder is visible if the link breaks */
+    background-color: var(--background-light); 
+    display: block; /* Ensure no extra spacing below the image */
+}
+.product-info {
+    padding: 15px;
+}
+/* Account Pages (Pages 7-12) */
+.account-page {
+  display: flex;
+  max-width: 1200px;
+  margin: 20px auto;
+  background-color: rgb(239, 244, 184);
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+.account-nav {
+  width: 250px;
+  padding: 20px;
+  border-right: 1px solid #eee;
+}
+
+.account-nav a {
+  display: block;
+  padding: 10px 0;
+  color: #666;
+  text-decoration: none;
+}
+
+.account-nav .nav-active {
+  background-color: #f0e1f4; /* Light purple highlight for active page */
+  color: #9c27b0;
+  padding: 10px;
+  margin: -10px;
+  border-radius: 4px;
+}
+
+.account-content {
+  flex-grow: 1;
+  padding: 30px;
+}
+
+/* Logout Modal (Page 12) */
+.logout-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logout-modal {
+    background: rgb(237, 216, 132);
+    padding: 30px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.modal-actions button {
+    margin: 10px;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+.confirm-button {
+    background-color: #ff3333;
+    color: white;
+}
+
+.cancel-button {
+    background-color: #ccc;
+}
+
+
+
+
+/* --- Global Container and Background --- */
+.product-detail-page {
+    font-family: Arial, sans-serif;
+    padding: 40px 20px;
+    background-color: #f0f0f0; /* Outer background */
+    display: flex;
+    justify-content: center;
+}
+
+.detail-container {
+    display: flex;
+    max-width: 900px;
+    width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    /* The main card background is split into two colors */
+}
+
+/* --- Left Section (Image, Price, Buttons) --- */
+.detail-image-section {
+    flex: 1;
+    padding: 30px;
+    background-color: #fff; /* White background for the image section */
+    position: relative;
+    border-radius: 8px 0 0 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.new-tag {
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: #000;
+    color: white;
+    padding: 8px 15px;
+    font-weight: bold;
+    font-size: 0.9em;
+    border-radius: 8px 0 8px 0;
+    z-index: 10;
+}
+
+.wishlist-icon {
+    position: absolute;
+    top: 30px;
+    right: 30px;
+    font-size: 1.5em;
+    color: #999;
+    cursor: pointer;
+}
+
+.product-image-display {
+    width: 100%;
+    max-width: 350px;
+    height: 300px; /* Adjust height as needed */
+    margin: 20px 0;
+    /* Placeholder styles */
+    background-color: #f7f7f7; 
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.image-placeholder {
+    /* If you're not using an actual image tag */
+    color: #aaa;
+    font-style: italic;
+}
+
+.product-price {
+    font-size: 2em;
+    font-weight: bold;
+    color: #333;
+    margin: 15px 0 25px 0;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 15px;
+    width: 100%;
+    max-width: 350px;
+}
+
+.btn-buy-now, .btn-add-to-cart {
+    flex: 1;
+    padding: 12px 0;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+.btn-buy-now {
+    background-color: #D7BEE6; /* Lilac/Purple color from the screenshot */
+    color: #333;
+}
+
+.btn-add-to-cart {
+    background-color: #D7BEE6; /* Same color for consistency */
+    color: #333;
+}
+
+.btn-buy-now:hover, .btn-add-to-cart:hover {
+    background-color: #C0A6D3;
+}
+
+/* --- Right Section (Details, Selectors) --- */
+.detail-info-section {
+    flex: 1;
+    padding: 30px;
+    background-color: #fffaf0; /* Creamy background color from the screenshot */
+    border-radius: 0 8px 8px 0;
+}
+
+.product-brand {
+    font-size: 1em;
+    font-weight: bold;
+    color: #666;
+    margin-bottom: 5px;
+}
+
+.product-title {
+    font-size: 2.2em;
+    font-weight: 500;
+    color: #333;
+    margin: 0 0 15px 0;
+}
+
+/* Rating Section */
+.rating-area {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 0;
+    margin-bottom: 25px;
+    border-bottom: 1px solid #eee;
+}
+
+.rating-value {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #333;
+}
+
+.rating-stars svg {
+    margin-right: 2px;
+}
+
+.rating-count {
+    font-size: 0.9em;
+    color: #777;
+}
+
+.selector-title {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #333;
+    margin: 20px 0 10px 0;
+}
+
+/* Size Selector */
+.size-selector {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.size-option {
+    padding: 10px 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background-color: #fff;
+    cursor: pointer;
+    font-weight: bold;
+    color: #333;
+    transition: all 0.2s;
+}
+
+.size-option.active {
+    background-color: #333;
+    color: white;
+    border-color: #333;
+}
+
+.size-option:hover:not(.active) {
+    border-color: #666;
+}
+
+/* Color Selector */
+.color-selector {
+    display: flex;
+    gap: 15px;
+}
+
+.color-option {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    cursor: pointer;
+    position: relative;
+    box-shadow: 0 0 0 1px #eee; /* Subtle internal shadow */
+    transition: transform 0.2s;
+}
+
+.color-option.active {
+    transform: scale(1.1);
+    box-shadow: 0 0 0 3px #333; /* Outer ring for active color */
+}
+
+.color-active-dot {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 8px;
+    height: 8px;
+    background-color: white;
+    border-radius: 50%;
+}
+
+
+/* --- Page Container and Background --- */
+.contact-page {
+    font-family: Arial, sans-serif;
+    padding: 60px 500px;
+    background-color: #f3e7e7; /* Outer background */
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* The central content block (matching the creamy background in the screenshot) */
+.contact-page > div {
+    max-width: 1000px;
+    width: 100%;
+}
+
+/* --- Header Section --- */
+.contact-header {
+    text-align: center;
+    padding: 400px;
+    margin-bottom: 20px;
+    background-color: #fffaf0; /* The light, creamy background color */
+    border-radius: 10px;
+    /* Optional: Adding the subtle curved overlay look with pseudo-elements if necessary */
+}
+
+.contact-header h2 {
+    font-size: 2.5em;
+    font-weight: bold;
+    color: #ad1c1c;
+    margin-bottom: 5px;
+}
+
+.contact-header p {
+    font-size: 1.1em;
+    color: #666;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+/* --- Cards Container --- */
+.contact-cards-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px;
+}
+
+/* --- Individual Contact Card --- */
+.contact-card {
+    flex: 1;
+    min-width: 300px;
+    max-width: 400px;
+    background-color: #cbb9b9;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    padding: 40px 30px;
+    text-align: center;
+}
+
+.contact-icon-wrapper {
+    margin-bottom: 200px;
+}
+
+.contact-card h3 {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 100px;
+}
+
+.card-description {
+    font-size: 0.95em;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+/* Styling for the phone number/email line */
+.contact-info-line-1 {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #9370db; /* The primary purple color */
+    margin-bottom: 5px;
+}
+
+/* Styling for the hours/response time line */
+.contact-info-line-2 {
+    font-size: 0.9em;
+    color: #777;
+    margin-top: 0;
+}
+
+/* --- Responsive Adjustments --- */
+@media (max-width: 768px) {
+    .contact-cards-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .contact-card {
+        min-width: 80%;
+        margin-bottom: 20px;
+    }
+}
+/* --- Payment Method Page Styles --- */
+
+/* 1. Sets the overall text color in the container to black */
+.payment-method-container {
+    color: black; 
+    max-width: 700px;
+}
+
+.payment-method-container h1 {
+    margin-top: 0;
+    margin-bottom: 25px;
+    font-size: 1.8em;
+}
+
+.method-card {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    margin-bottom: 15px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    background-color: white;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.method-card:hover {
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.method-card.active-method {
+    border-color: #9c27b0; /* Highlight active method */
+    background-color: #f7e6ff; /* Light background for active method */
+}
+
+.method-card .icon {
+    width: 60px;
+    height: 40px;
+    margin-right: 20px;
+    /* Placeholder styling for icons */
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.8em;
+    border-radius: 4px;
+    color: #666;
+    text-align: center;
+}
+
+.method-details h3 {
+    margin: 0 0 5px 0;
+    font-size: 1.1em;
+    color: black; /* Explicitly ensure heading is black */
+}
+
+.method-details p {
+    margin: 0;
+    font-size: 0.9em;
+    color: #555; /* Keep secondary text a bit lighter for contrast */
+}
+
+
+
+
+/* General Styling & Layout */
+body {
+  margin: 0,3;
+  padding: 205px,200px;
+  font-family: Arial, sans-serif;
+  background-color: #e9e2e2; /* Very light background for the whole page */
+}
+
+/* Account Page Layout */
+.account-page {
+  display: flex;
+  /* padding: 205px,200px; */
+  min-height: 100vh;
+}
+
+/* This targets the main content area (right side) */
+.account-content {
+  flex-grow: 1; /* Takes up the remaining space */
+  padding: 40px;
+  background-color: #ffffff; /* White background for main content area */
+  border-left: 1px solid #eee; /* Optional separator line */
+}
+
+.account-content h1 {
+  font-size: 2em;
+  font-weight: bold;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+/* --- Favorites Grid Layout --- */
+
+.favorites-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* Responsive grid */
+  gap: 30px;
+  padding: 20px 0;
+}
+
+/* --- Individual Favorites Card Styling --- */
+
+.favorites-card {
+  background-color: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease;
+  position: relative;
+  max-width: 320px;
+  display: flex;
+  flex-direction: column;
+}
+
+.favorites-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.product-image {
+  height: 200px; /* Fixed height for the image area */
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f5f5f5;
+   /* background-image: url('https://t3.ftcdn.net/jpg/16/40/81/40/240_F_1640814007_bqfoDUROWshKpqBXHugJwOFyLJEJkw9U.jpg'); */
+}
+.favorites-grid-1{
+    background-image: url('https://t3.ftcdn.net/jpg/16/40/81/40/240_F_1640814007_bqfoDUROWshKpqBXHugJwOFyLJEJkw9U.jpg');
+}
+
+/* Styling for the image itself (if it were an <img> tag) */
+.product-image img {
+    /* background-image: url('https://t3.ftcdn.net/jpg/16/40/81/40/240_F_1640814007_bqfoDUROWshKpqBXHugJwOFyLJEJkw9U.jpg');  */
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Ensures the image covers the area without distortion */
+}
+
+.product-info {
+  padding: 15px;
+  text-align: center;
+  flex-grow: 1; /* Pushes the button to the bottom */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.product-name {
+  font-size: 1.1em;
+  font-weight: 600;
+  margin: 0 0 5px 0;
+  color: #333;
+}
+
+.product-price {
+  font-size: 1.05em;
+  font-weight: bold;
+  color: #880085; /* A color closer to the purple in the sidebar */
+  margin-bottom: 10px;
+}
+
+/* --- Add to Cart Button --- */
+
+.add-to-cart-button {
+  background-color: #880085; /* Purple background */
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin: 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.95em;
+  font-weight: 500;
+  transition: background-color 0.2s;
+  width: calc(100% - 30px); /* Fill the width of the card (minus padding) */
+  text-align: center;
+}
+
+.add-to-cart-button:hover {
+  background-color: #a020f0; /* Lighter purple on hover */
+}
+
+/* --- AccountNav (Sidebar) Styling --- */
+/* Assuming AccountNav structure has a main class 'account-nav' and list items 'nav-item' */
+
+.account-nav {
+  width: 250px;
+  padding: 40px 0;
+  background-color: #f7f7f7;
+  display: flex;
+  flex-direction: column;
+  /* Adjusting background color gradient to match the screenshot */
+  background: linear-gradient(to right, #ffffff, #fff0f0); 
+}
+
+.account-nav h2 {
+    font-size: 1.2em;
+    padding: 0 20px;
+    margin-bottom: 15px;
+    color: #555;
+}
+
+.account-nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.account-nav li {
+  margin: 0;
+}
+
+.nav-link {
+  display: block;
+  padding: 12px 20px;
+  text-decoration: none;
+  color: #333;
+  font-size: 1.1em;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+/* Styling for the active link (Favorites) */
+.nav-link.active,
+.nav-link:hover {
+  background-color: #880085; /* Purple background */
+  color: white;
+}
+
+/* Specific styling for the Favorites item based on your component structure */
+/* In your Favorites.js, the AccountNav component must internally handle setting the 'active' class/style on the 'Favorites' link. */
+
+/* Assuming the AccountNav link for 'Favorites' looks like this in its component: 
+   <Link to="/favorites" className={isActive ? 'nav-link active' : 'nav-link'}>Favorites</Link> */
+
+
+
+
+   /* TRACK-ORDER */
+   /* General Layout (assuming AccountNav styles are defined elsewhere or shared) */
+.account-page {
+  display: flex;
+  /* padding: 400px,200px; */
+  /* min-height: 10vh; */
+  /* Background styling similar to the screenshot's overall page */
+  /* background-color: #f7f7f7;  */
+   max-width: 12000px;  
+    /* margin: 0 auto;  */
+    padding:450px; 
+    background-color: #fffaf0; /* The light, creamy background seen in the screenshot */
+    min-height: 5vh;
+}
+
+/* This is the main content area (right side) */
+.account-content {
+  flex-grow: 1;
+  padding: 400px,200px;
+  background-color: #f8f3f3; /* White background for main content area */
+}
+
+.account-content h1 {
+  font-size: 2em;
+  font-weight: bold;
+  margin-bottom: 30px;
+  color: #0ca479;
+}
+
+/* --- Order Information Card & Layout --- */
+
+.order-info-card {
+  display: flex;
+  flex-direction: column;
+  padding-right: 20px;
+  max-width: 8000px; /* Constrain the width of the content area */
+}
+
+.order-info-card h2 {
+  font-size: 1.5em;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #bc2424;
+  border-bottom: 1px solid #171616;
+  padding-bottom: 10px;
+}
+
+.order-info-card p {
+  font-size: 1.1em;
+  line-height: 1.6;
+  margin: 5px 0;
+}
+
+.order-info-card strong {
+    font-weight: 700;
+}
+
+/* Specific Layout for Order Details and Image */
+.order-details-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+/* Styling for the details section (left side of the card) */
+.details-section {
+    flex-grow: 1;
+}
+
+/* Styling for the product image (right side) */
+.product-image-small {
+    width: 150px;
+    height: 150px;
+    background-color: #a48f1a;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.product-image-small img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* Styling for the color dot/circle */
+.color-dot {
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background-color: #e11d1d; /* Dark Red color from the screenshot */
+  margin-left: 10px;
+  vertical-align: middle;
+  border: 1px solid #333; /* Border to make it stand out */
+}
+
+/* --- Tracking Timeline --- */
+
+.tracking-timeline {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 50px;
+  padding: 0 50px;
+  position: relative;
+  max-width: 600px;
+}
+
+/* Horizontal line connecting the steps (The main timeline) */
+.tracking-timeline::before {
+  content: '';
+  position: absolute;
+  top: 15px; /* Adjust based on step placement */
+  left: 50px;
+  right: 50px;
+  height: 4px;
+  background-color: #e31a1a; /* Light grey color for the progress bar */
+  z-index: 1;
+}
+
+.step {
+  position: relative;
+  text-align: center;
+  font-size: 0.9em;
+  color: #101010;
+  z-index: 3; /* Ensures text is above the line */
+}
+
+/* The circular indicators for each step */
+.step::before {
+  content: ' ';
+  display: block;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: #0fca31; /* Default inactive color */
+  margin: 0 auto 10px auto;
+  border: 3px solid #ed1515; 
+}/* White center ring */
+
+
+
+/* PROFILE */
+
+/* --- Shared Layout (from previous pages) --- */
+
+.account-page {
+  display: flex;
+  min-height: 100vh;
+  background-color: #faf6f6; /* Very light overall background */
+}
+
+.account-content {
+  flex-grow: 1;
+  padding: 40px;
+  background-color: #e6dbdb;
+}
+
+.account-content h1 {
+  font-size: 2em;
+  font-weight: bold;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+/* --- Profile Information Section --- */
+
+.profile-section {
+  padding-right: 20px;
+  margin-bottom: 40px;
+}
+
+.profile-section h2 {
+  font-size: 1.5em;
+  font-weight: 600;
+  margin-bottom: 25px;
+  color: #ec0b0b;
+  border-bottom: 1px solid #282020;
+  padding-bottom: 10px;
+}
+
+.profile-fields {
+  display: flex;
+  flex-wrap: wrap; /* Allows fields to wrap on smaller screens */
+  gap: 20px;
+  align-items: flex-start;
+  color: #ec0b0b;
+}
+
+/* The layout container that holds the image and text fields */
+.profile-fields-container {
+    display: flex;
+    gap: 40px;
+    width: 100%;
+    color: #ec0b0b;
+}
+
+/* Styling for the Profile Image */
+.profile-image-container {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    overflow: hidden;
+    background-color: #f0f0f0;
+    border: 3px solid #ddd;
+    flex-shrink: 0; /* Prevents image area from shrinking */
+}
+
+.profile-image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Container for the text fields (User Name, Email, etc.) */
+.profile-text-fields {
+    display: grid;
+    /* Grid layout for two columns: label on left, value on right (or a single column for both) */
+    grid-template-columns: 1fr 1fr; 
+    gap: 10px 40px; /* Vertical and horizontal gap */
+    flex-grow: 1;
+}
+
+/* Styling for the individual profile lines (Name, Email, etc.) */
+.profile-fields p {
+  font-size: 1.1em;
+  line-height: 1.5;
+  margin: 0;
+  color: #121111;
+}
+
+.profile-fields strong {
+  font-weight: 700;
+}
+
+/* --- Security Settings Section --- */
+
+.security-section {
+  padding-right: 20px;
+  margin-top: 40px;
+}
+
+.security-section h2 {
+  font-size: 1.5em;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #d51111;
+  border-bottom: 1px solid #0e0d0d;
+  padding-bottom: 10px;
+}
+
+/* Container for the list items and their action buttons */
+.security-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.security-section p {
+    font-size: 1.1em;
+    color: #252323;
+    line-height: 1.5;
+    margin: 10px 0;
+    cursor: pointer; /* Suggests these are clickable links/actions */
+    width: 100%; /* Make sure they take full width if no button is beside them */
+}
+
+
+/* --- Button Styling (Update / Recent Activity) --- */
+
+.update-button,
+.recent-activity-button {
+  background-color: #880085; /* Purple background */
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.95em;
+  font-weight: 500;
+  transition: background-color 0.2s;
+  margin-left: auto; /* Pushes the button to the right */
+}
+
+.update-button:hover,
+.recent-activity-button:hover {
+  background-color: #a020f0;
+}
+
+
+
+/* ODER-HISTORY */
+
+
+/* --- Shared Layout (Account Page structure) --- */
+
+.account-page {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f7f7f7;
+}
+
+.account-content {
+  flex-grow: 1;
+  padding: 40px;
+  background-color: #ffffff;
+}
+
+.account-content h1 {
+  font-size: 2em;
+  font-weight: bold;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+/* --- Individual Order Card Styling --- */
+
+.order-card {
+  display: flex;
+  align-items: center; /* Vertically centers the content in the flex container */
+  gap: 20px;
+  padding: 15px 20px;
+  margin-bottom: 20px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
+  background-color: #fff;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Container for the product image (to match the size in the screenshot) */
+.product-image-small {
+  width: 80px;
+  height: 80px;
+  overflow: hidden;
+  border-radius: 4px;
+  background-color: #f5f5f5;
+  flex-shrink: 0; /* Prevents the image from shrinking */
+}
+
+.product-image-small img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Container for the main order details (name, price, size/color) */
+.order-details-group {
+    flex-grow: 1; /* Takes up space between image and status */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.order-details-group p {
+    margin: 3px 0;
+    font-size: 1em;
+    color: #333;
+}
+
+.product-name {
+    font-weight: 600;
+    font-size: 1.1em;
+}
+
+.product-price {
+    font-weight: 700;
+    color: #880085; /* Purple tone */
+}
+
+/* Styling for the color dot */
+.color-dot {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: #8B0000; /* Example: Brown/Red color for the bag */
+  margin-left: 5px;
+  vertical-align: middle;
+  border: 1px solid #ccc;
+}
+
+/* Container for the delivery/status information (right side) */
+.status-details-group {
+    text-align: right;
+    width: 200px; /* Give it a fixed width for alignment */
+    flex-shrink: 0;
+}
+
+.delivery-date {
+    font-weight: 600;
+    color: #555;
+    margin-bottom: 5px;
+}
+
+.status {
+    font-size: 0.9em;
+    color: #008000; /* Green for success/delivered */
+    font-weight: 500;
+}
+
+/* Status for pending orders (e.g., placed, shipped) */
+.status:not(.delivered) {
+    color: #ffa500; /* Orange/Gold color for pending */
+}
+
+/* Specific button styling (if there was one, for 'Track Order') */
+/* The screenshot does not show a button, but if you add one: */
+.order-card button {
+    background-color: #880085;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.9em;
+    transition: background-color 0.2s;
+    margin-left: 10px;
+}
+
+.order-card button:hover {
+    background-color: #a020f0;
+}
+
+/* Specific styling for the delivered status */
+.status.delivered {
+    color: #008000;
+}
+
+
+
+
+/* PEYMENT */
+/*
+ * General Variables (Matching the PUMA - SHOE & SOLE Theme)
+ */
+:root {
+    --primary-color: #555;
+    --background-color-page: #f7f1e7; /* Light beige page background */
+    --sidebar-color: #e8dccb; /* Darker beige/tan for the sidebar */
+    --accent-color: #a366d9; /* Purple for active/highlighted elements */
+    --card-background: #ffffff;
+    --dark-gray: #333;
+    --light-gray: #eee;
+}
+
+/* Page Setup */
+.account-page {
+    background-color: var(--background-color-page);
+    padding:300PX;
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+.account-layout {
+    display: flex;
+    max-width: 1200px;
+    margin: 30px auto;
+    background-color: var(--background-color-page);
+    position: relative;
+}
+
+/* Background Swoosh/Shape (Simulated to match the image) */
+.account-layout::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: 70%; 
+    background-color: var(--card-background); /* White background for the content area */
+    /* This shape mimics the curved beige area from the image extending over the content */
+    background-image: radial-gradient(circle at 10% 10%, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0) 50%, var(--background-color-page) 50%);
+    z-index: 1;
+}
+
+/* Sidebar Styling */
+.account-sidebar {
+    flex: 0 0 250px; /* Fixed width for the sidebar */
+    background-color: var(--sidebar-color); 
+    padding: 30px 0;
+    z-index: 2; /* Ensure sidebar is above the background swoosh */
+}
+
+.sidebar-heading {
+    font-size: 1.1em;
+    font-weight: bold;
+    color: var(--dark-gray);
+    padding: 0 30px 15px 30px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+    margin-top: 0;
+}
+
+.account-sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.account-sidebar li a {
+    display: block;
+    padding: 12px 30px;
+    color: var(--primary-color);
+    text-decoration: none;
+    transition: background-color 0.1s;
+    font-weight: 500;
+}
+
+.account-sidebar li.active {
+    background-color: var(--accent-color);
+    position: relative;
+}
+
+.account-sidebar li.active a {
+    color: white;
+    font-weight: bold;
+}
+
+/* Content Area Styling */
+.account-content {
+    flex-grow: 1;
+    padding: 30px 50px 30px 30px;
+    background-color: var(--card-background);
+    z-index: 2;
+    min-width: 600px;
+}
+
+.content-title {
+    font-size: 2em;
+    font-weight: bold;
+    color: var(--dark-gray);
+    margin: 0 0 30px 0;
+}
+
+/* Payment Card Styling */
+.payment-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--card-background);
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid var(--light-gray);
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.payment-card.default-card {
+    border-left: 5px solid var(--accent-color);
+}
+
+.payment-info {
+    display: flex;
+    align-items: center;
+}
+
+.payment-icon {
+    width: 60px;
+    height: 40px;
+    margin-right: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.payment-title {
+    font-size: 1.1em;
+    font-weight: bold;
+    color: var(--dark-gray);
+    margin: 0;
+}
+
+.payment-subtitle {
+    font-size: 0.9em;
+    color: var(--primary-color);
+    margin: 5px 0 0 0;
+}
+
+.payment-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.action-default {
+    color: #4CAF50; /* Green color for default status */
+    font-weight: bold;
+    font-size: 0.9em;
+}
+
+.action-button {
+    background: none;
+    border: none;
+    color: var(--primary-color);
+    font-size: 0.9em;
+    cursor: pointer;
+    text-decoration: underline;
+    padding: 0;
+    transition: color 0.1s;
+}
+
+.action-button:hover {
+    color: var(--dark-gray);
+}
+
+.remove-button {
+    color: #cc0000; /* Red color for remove */
+    text-decoration: none;
+}
+
+
+
+/* CART */
+/*
+ * General Variables (Matching the PUMA - SHOE & SOLE Theme)
+ */
+:root {
+    --primary-color: #555;
+    --background-color-page: #f7f1e7; /* Light beige page background */
+    --content-background: #ffffff; /* White background for main sections */
+    --summary-background: #fcf8f0; /* Very light beige for price details box */
+    --accent-color: #a366d9; /* Purple for Place Order button */
+    --dark-gray: #333;
+    --light-gray: #eee;
+    --star-color: gold;
+}
+
+/* Page Setup */
+.cart-page {
+    background-color: var(--background-color-page);
+    min-height: 50vh;
+    font-family: Arial, sans-serif;
+    margin: 0 auto;
+    padding:  400px;
+}
+
+/* Main Layout Container */
+.cart-layout {
+    display: flex;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px 20px;
+    gap: 30px;
+    position: relative;
+    z-index: 1; /* For stacking context with the background swoosh */
+}
+
+/* Background Swoosh/Shape (Simulated) */
+.cart-page::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 100%;
+    background-color: var(--background-color-page);
+    /* This shape mimics the curved beige area in the image */
+    background-image: radial-gradient(circle at 100% 5%, rgba(201, 16, 16, 0) 0%, rgba(255, 255, 255, 0) 50%, var(--background-color-page) 50%);
+    z-index: 0;
+}
+
+/* Cart Items Section */
+.cart-items-section {
+    flex: 2; /* Takes up more space */
+    padding: 20px;
+}
+
+.cart-title {
+    font-size: 2em;
+    font-weight: bold;
+    color: var(--dark-gray);
+    margin: 0 0 10px 0;
+}
+
+/* Delivery Address Block */
+.delivery-address {
+    margin-bottom: 30px;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--light-gray);
+    border-top: 1px solid var(--light-gray);
+}
+
+.address-header {
+    font-size: 1em;
+    font-weight: normal;
+    color: var(--primary-color);
+    margin: 0;
+}
+
+.address-header span {
+    font-weight: bold;
+}
+
+.address-line {
+    font-size: 0.9em;
+    color: var(--primary-color);
+    margin: 5px 0 0 0;
+}
+
+
+/* Cart Item Card Styling */
+.cart-item-card {
+    display: flex;
+    align-items: flex-start;
+    background-color: var(--content-background);
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 5px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    position: relative;
+    gap: 20px;
+}
+
+.item-new-tag {
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: var(--dark-gray);
+    color: white;
+    padding: 5px 10px;
+    font-size: 0.8em;
+    font-weight: bold;
+    text-transform: uppercase;
+    border-radius: 5px 0 5px 0;
+}
+
+.item-image-placeholder {
+    width: 150px;
+    height: 150px;
+    background-color: var(--light-gray);
+    border-radius: 5px;
+    flex-shrink: 0;
+    /* To show the specific items (Bag and Shoe) */
+    background-size: cover;
+    background-position: center;
+}
+
+/* Specific image placeholders for visual accuracy */
+.cart-items-list > :first-child .item-image-placeholder {
+    background-image: url('https://mokobara.com/cdn/shop/files/The-Dawn-Tote-3.0-Coconut-Cream-1.jpg?v=1758539778');
+}
+.cart-items-list > :last-child .item-image-placeholder {
+    background-image: url('https://img.tatacliq.com/images/i18//437Wx649H/MP000000022648417_437Wx649H_202406200154121.jpeg');
+}
+
+
+.item-details {
+    flex-grow: 1;
+}
+
+.item-brand {
+    font-size: 1em;
+    font-weight: bold;
+    color: var(--dark-gray);
+    margin: 0;
+}
+
+.item-name {
+    font-size: 1.5em;
+    font-weight: normal;
+    color: var(--dark-gray);
+    margin: 5px 0 10px 0;
+}
+
+.item-price {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: var(--dark-gray);
+    margin: 0 0 10px 0;
+}
+
+.item-rating-placeholder span {
+    color: var(--star-color);
+    font-size: 1.1em;
+}
+
+.item-quantity-control {
+    display: flex;
+    align-items: center;
+    border: 1px solid var(--light-gray);
+    border-radius: 5px;
+    overflow: hidden;
+    position: absolute;
+    bottom: 20px;
+    left: 170px; /* Position next to the image */
+}
+
+.quantity-btn {
+    background-color: var(--light-gray);
+    border: none;
+    padding: 8px 12px;
+    font-size: 1em;
+    cursor: pointer;
+    color: var(--dark-gray);
+}
+
+.quantity-display {
+    padding: 8px 15px;
+    font-weight: bold;
+    color: var(--dark-gray);
+    background-color: white;
+}
+
+.quantity-btn:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+}
+
+
+/* Cart Summary Section */
+.cart-summary-section {
+    flex: 1; /* Takes up less space than the item list */
+}
+
+.price-details-box {
+    background-color: var(--summary-background);
+    padding: 30px;
+    border-radius: 5px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.details-header {
+    font-size: 1.1em;
+    font-weight: bold;
+    color: var(--dark-gray);
+    margin: 0 0 20px 0;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--light-gray);
+}
+
+.price-line {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1em;
+    margin-bottom: 10px;
+    color: var(--primary-color);
+}
+
+.price-line span:first-child {
+    font-weight: normal;
+}
+
+.price-line span:last-child {
+    font-weight: 500;
+}
+
+.discount-line span:last-child {
+    color: #4CAF50; /* Green for discount */
+}
+
+.total-amount-section {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid var(--dark-gray); /* Darker line for total separation */
+    color: var(--dark-gray);
+}
+
+.place-order-button {
+    width: 100%;
+    padding: 15px;
+    margin-top: 25px;
+    background-color: var(--accent-color);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.place-order-button:hover {
+    background-color: #8c53c4;
+}
+
+
+
+
+
+
+
+/* --- Global Styling for Account Pages --- */
+body {
+    background-color: #F8F4F2; /* Light beige body background */
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+
+
+
+
+
+
+/* FAVORITES ..............................................*/
+
+
+/* Highlight for the currently selected page ('Favorites') */
+.account-nav li:nth-child(5) { /* Targeting 'Favorites' */
+    background-color: #9370DB; /* Purple background */
+    color: white;
+    font-weight: 600;
+}
+
+
+/* --- 3. Account Content Area (Favorites Grid) --- */
+
+.account-content {
+    flex: 1; /* Takes the remaining space */
+    padding: 0 20px;
+}
+
+.account-content h1 {
+    font-size: 2.5em;
+    font-weight: 600;
+    color: #333;
+    margin-top: 0;
+    margin-bottom: 30px;
+    position: relative;
+    z-index: 1;
+}
+
+/* The grid layout for favorite products (2 columns) */
+.favorites-grid {
+    display: grid;
+    /* Two columns, which is the layout in the screenshot */
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 30px 25px; 
+}
+
+
+/* --- 4. Favorites Card Styling --- */
+
+.favorites-card {
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 15px;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.product-image {
+    width: 100%;
+    height: 180px; 
+    overflow: hidden;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.product-image img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain; 
+}
+
+.product-name {
+    font-size: 1em;
+    font-weight: 600;
+    color: #333;
+    margin: 5px 0;
+}
+
+.product-price {
+    font-size: 1.1em;
+    color: #333;
+    font-weight: 700;
+    margin: 5px 0 10px 0;
+}
+
+/* Star Rating Simulation (You'll need to add a stars div to your component) */
+.favorites-card .stars { 
+    color: gold;
+    font-size: 0.9em;
+    margin-bottom: 10px;
+}
+
+/* Add to Cart Button (The purple button) */
+.add-to-cart-button {
+    background-color: #A064FF; /* Soft purple color */
+    color: white;
+    border: none;
+    padding: 10px 0; 
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+    width: 100%; 
+    margin-top: 10px;
+}
+
+/* Heart Icon/Favorite Status Simulation */
+.favorites-card::after { 
+    content: '♥'; /* Unicode heart symbol */
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 1.2em;
+    color: #E63946; /* Red color for favorited item */
+    cursor: pointer;
+}
